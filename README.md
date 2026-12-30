@@ -26,10 +26,12 @@ Hasta la versión 0.4 se llamaba Fulgor; la configuración se traspasa sola.
 
 ## Descargar
 
-Descarga `nimbo.exe` desde [**Releases**](../../releases/latest) y ábrelo. No hay que instalar nada.
+[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.7.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
+
+También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.7.0-windows-x64.zip), con las licencias.
 
 Windows puede mostrar «Windows protegió su PC», porque el programa no está firmado. Comprueba que lo descargaste de
-aquí y pulsa **Más información > Ejecutar de todas formas**. Cada versión incluye su suma SHA-256.
+aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-256 están en [SHA256.txt](descargas/SHA256.txt).
 
 ![Mando](imagenes/mando.png)
 
