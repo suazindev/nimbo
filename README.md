@@ -1,6 +1,6 @@
 # Nimbo
 
-Macros, reasignación de teclas, perfiles e iluminación en Windows 10 y 11, con cualquier teclado, ratón o mando.
+Macros, reasignación de teclas, perfiles e iluminación en Windows 10 y 11, con cualquier teclado, ratón, mando o cascos.
 Un solo `.exe`, sin instalación, sin cuenta, sin telemetría y sin conexión a internet.
 
 > Proyecto independiente, sin relación con Razer, Sony ni Microsoft ni respaldo suyo. Sus marcas se
@@ -16,9 +16,11 @@ Un solo `.exe`, sin instalación, sin cuenta, sin telemetría y sin conexión a 
   escribir texto, abrir un programa, cambiar el DPI o el perfil, o quedar desactivado.
 - **Mando:** detecta mandos Xbox, PS3, PS4 y PS5, los dibuja en pantalla y responde en directo. Botones, gatillos y
   direcciones de los sticks lanzan macros o pulsan teclas. Muestra la conexión y la batería.
+- **Cascos:** volumen, micrófono y silencio de cualquier marca, y un botón o tecla para silenciar el micrófono.
+  Muestra la batería de los modelos compatibles.
 - **Segunda capa:** mantén una tecla y el resto cambia de función.
 - **Perfiles:** se activan solos al poner delante el juego o programa vinculado.
-- **Dispositivos Razer:** DPI por niveles, sondeo (125/500/1000 Hz), efectos de luz, brillo y batería.
+- **Dispositivos Razer:** botones extra del ratón (lado derecho, DPI…), DPI por niveles, sondeo (125/500/1000 Hz), efectos de luz, brillo y batería.
 
 Las macros y asignaciones funcionan con teclados y ratones de cualquier marca.
 
@@ -26,9 +28,9 @@ Hasta la versión 0.4 se llamaba Fulgor; la configuración se traspasa sola.
 
 ## Descargar
 
-[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.7.1, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
+[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.8.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
 
-También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.7.1-windows-x64.zip), con las licencias.
+También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.8.0-windows-x64.zip), con las licencias.
 
 Windows puede mostrar «Windows protegió su PC», porque el programa no está firmado. Comprueba que lo descargaste de
 aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-256 están en [SHA256.txt](descargas/SHA256.txt).
@@ -38,6 +40,7 @@ aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-25
 | | |
 |---|---|
 | ![Ratón](imagenes/raton.png) | ![Teclado](imagenes/teclado.png) |
+| ![Cascos](imagenes/cascos.png) | |
 | ![Macros](imagenes/macros.png) | ![Perfiles](imagenes/perfiles.png) |
 
 ## Uso
@@ -53,6 +56,29 @@ Abre `nimbo.exe`. El motor queda en la bandeja del sistema y la ventana se puede
 Se importan teclas, clics, rueda, esperas, texto, bucles y macros anidadas. Los movimientos del ratón y otras
 acciones propias de Synapse se omiten, y Nimbo avisa cuando ocurre. El formato no está documentado por Razer:
 si un archivo no se importa bien, abre una incidencia y adjúntalo.
+
+### Botones extra del ratón
+
+Windows solo reconoce cinco botones y la rueda. En los ratones Razer que lo permiten, Nimbo pregunta al propio
+ratón qué otros botones tiene, los dibuja y deja asignarlos. Para saber cuál es cuál, pulsa **Detectar tecla o
+botón** y después el botón. El cambio es temporal: no se escribe en la memoria del ratón y se deshace al salir.
+
+Con otras marcas, asigna a esos botones una tecla de F13 a F24 en su programa y usa **Detectar tecla o botón**.
+
+### Cascos y batería
+
+| Aparato | Batería |
+|---|---|
+| SteelSeries Arctis 1, 7, 7+ y 9; Nova 3P, 5, 7 y Pro Wireless | Sí |
+| HyperX Cloud II Wireless, III S, Alpha y Alpha 2 Wireless | Sí |
+| Corsair Void y HS70 | Sí |
+| Logitech con receptor o cable (ratones, teclados y cascos con HID++ 2.0) | Sí |
+| Cualquiera por Bluetooth | Si Windows la muestra en Configuración |
+| Ratones y teclados Razer | Sí |
+| Cascos Razer con receptor USB | Todavía no |
+
+El volumen y el micrófono funcionan con todos. El ecualizador y el sonido envolvente dependen del programa de cada marca.
+Esta lectura sigue protocolos documentados por la comunidad y no se ha probado con cada modelo: si el tuyo falla, abre una incidencia.
 
 ### Mandos
 
@@ -90,7 +116,7 @@ si un archivo no se importa bien, abre una incidencia y adjúntalo.
   competitivos prohíben las macros. Consulta sus normas y usa «Sin macros ni reasignaciones» en ese perfil.
 - **Programas como administrador:** Windows solo deja actuar sobre ellos si Nimbo también se ejecuta así.
 - Las asignaciones no distinguen entre dos teclados o ratones conectados a la vez.
-- Los botones que no envían nada a Windows (algunas teclas M o el botón de DPI) no se pueden capturar.
+- Cada perfil puede usar hasta 12 botones extra del ratón. Los ratones Razer antiguos pueden no admitirlos.
 - No hay efectos por tecla, sondeo de más de 1000 Hz ni escritura en la memoria de macros del ratón.
 - Conviene no tener Synapse abierto a la vez: ambos controlarían el mismo dispositivo.
 
