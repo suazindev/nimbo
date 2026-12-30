@@ -16,7 +16,7 @@ Un solo `.exe`, sin instalación, sin cuenta, sin telemetría y sin conexión a 
   escribir texto, abrir un programa, cambiar el DPI o el perfil, o quedar desactivado.
 - **Mando:** detecta mandos Xbox, PS3, PS4 y PS5, los dibuja en pantalla y responde en directo. Botones, gatillos y
   direcciones de los sticks lanzan macros o pulsan teclas. Muestra la conexión y la batería.
-- **Cascos:** volumen, micrófono y silencio de cualquier marca, y un botón o tecla para silenciar el micrófono.
+- **Cascos:** volumen, micrófono y silencio de cualquier marca, salidas Game y Chat por separado, cambio de salida y un botón o tecla para silenciar el micrófono.
   Muestra la batería de los modelos compatibles.
 - **Segunda capa:** mantén una tecla y el resto cambia de función.
 - **Perfiles:** se activan solos al poner delante el juego o programa vinculado.
@@ -28,9 +28,9 @@ Hasta la versión 0.4 se llamaba Fulgor; la configuración se traspasa sola.
 
 ## Descargar
 
-[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.8.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
+[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.9.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
 
-También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.8.0-windows-x64.zip), con las licencias.
+También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.9.0-windows-x64.zip), con las licencias.
 
 Windows puede mostrar «Windows protegió su PC», porque el programa no está firmado. Comprueba que lo descargaste de
 aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-256 están en [SHA256.txt](descargas/SHA256.txt).
@@ -77,7 +77,9 @@ Con otras marcas, asigna a esos botones una tecla de F13 a F24 en su programa y 
 | Ratones y teclados Razer | Sí |
 | Cascos Razer con receptor USB | Todavía no |
 
-El volumen y el micrófono funcionan con todos. El ecualizador y el sonido envolvente dependen del programa de cada marca.
+El volumen y el micrófono funcionan con todos. El ecualizador depende del programa de cada marca.
+
+**THX Spatial (Razer).** Nimbo lo enciende y lo apaga si Synapse ha instalado su salida THX o su componente THX y este reconoce los cascos. Está en pruebas: no se ha comprobado con cascos reales. Si el THX va dentro del mando USB, como parece en los Kraken Tournament Edition, aún no puede; la página Cascos permite guardar un informe para ayudar a añadirlos.
 Esta lectura sigue protocolos documentados por la comunidad y no se ha probado con cada modelo: si el tuyo falla, abre una incidencia.
 
 ### Mandos
