@@ -14,8 +14,10 @@ Un solo `.exe`, sin instalación, sin cuenta, sin telemetría y sin conexión a 
 - **Teclado y ratón en pantalla:** haz clic en la tecla o el botón que quieras cambiar.
 - **Ratón y Teclado:** cualquier tecla, botón o giro de rueda puede enviar una combinación, lanzar una macro,
   escribir texto, abrir un programa, cambiar el DPI o el perfil, o quedar desactivado.
-- **Mando:** detecta mandos Xbox, PS3, PS4 y PS5, los dibuja en pantalla y responde en directo. Botones, gatillos y
-  direcciones de los sticks lanzan macros o pulsan teclas. Muestra la conexión y la batería.
+- **Mando:** detecta mandos Xbox, PS3, PS4 y PS5, y en pruebas los de otras marcas. Los dibuja en pantalla y responde en directo. Botones,
+  gatillos y direcciones de los sticks lanzan macros o pulsan teclas. Muestra la conexión y la batería.
+- **Macros del mando:** su propia sección, para montarlas haciendo clic en el dibujo o grabarlas con el mando, y para crear botones rápidos.
+  Que pulsen botones del mando, o cambiar y anular los originales, requiere [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest).
 - **Cascos:** volumen, micrófono y silencio de cualquier marca, salidas Game y Chat por separado, cambio de salida y un botón o tecla para silenciar el micrófono.
   Muestra la batería de los modelos compatibles.
 - **Segunda capa:** mantén una tecla y el resto cambia de función.
@@ -28,9 +30,9 @@ Hasta la versión 0.4 se llamaba Fulgor; la configuración se traspasa sola.
 
 ## Descargar
 
-[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.9.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
+[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.10.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
 
-También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.9.0-windows-x64.zip), con las licencias.
+También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.10.0-windows-x64.zip), con las licencias.
 
 Windows puede mostrar «Windows protegió su PC», porque el programa no está firmado. Comprueba que lo descargaste de
 aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-256 están en [SHA256.txt](descargas/SHA256.txt).
@@ -40,7 +42,7 @@ aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-25
 | | |
 |---|---|
 | ![Ratón](imagenes/raton.png) | ![Teclado](imagenes/teclado.png) |
-| ![Cascos](imagenes/cascos.png) | |
+| ![Macros del mando](imagenes/macros-mando.png) | ![Cascos](imagenes/cascos.png) |
 | ![Macros](imagenes/macros.png) | ![Perfiles](imagenes/perfiles.png) |
 
 ## Uso
@@ -89,9 +91,14 @@ Esta lectura sigue protocolos documentados por la comunidad y no se ha probado c
 | PS4 y PS5 | Cable y Bluetooth | Porcentaje, de 10 en 10 |
 | Xbox | Cable, Bluetooth y adaptador | Porcentaje por Bluetooth si hay uno solo; si no, cuatro niveles |
 | PS3 | Solo con un controlador como DsHidMini | Si el controlador la transmite |
+| Otras marcas | En pruebas; el orden de los botones puede variar | No |
 
-- Las macros se lanzan desde el mando, pero no pueden pulsar botones del mando.
-- El juego recibe también el botón original. Windows no permite ocultárselo.
+- Sin instalar nada, los botones del mando pueden pulsar teclas y lanzar macros de teclado y ratón. El juego recibe también el botón original.
+- Para que las macros pulsen botones del mando, instala [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest), un controlador gratuito
+  que su autor ya no actualiza, y activa **Mando virtual** en la página **Mando**. El juego verá un mando Xbox manejado por Nimbo, sin vibración.
+  Aún no se ha comprobado con el controlador real.
+- El juego sigue viendo también tu mando. Si duplica pulsaciones o ignora el virtual, ocúltalo con
+  [HidHide](https://github.com/nefarius/HidHide/releases/latest); la página **Mando** explica cómo.
 - Con DS4Windows o Steam, el mando puede aparecer como Xbox o quedar reservado para ese programa.
 - Para leer la batería por Bluetooth, los mandos de PlayStation pasan a su modo completo al abrir la página **Mando**.
   Algún juego antiguo deja de reconocerlos hasta apagarlos y encenderlos; se puede desactivar ahí mismo.
@@ -107,7 +114,7 @@ Esta lectura sigue protocolos documentados por la comunidad y no se ha probado c
 
 - El motor y la ventana son procesos distintos: al cerrar la ventana se libera toda su memoria.
 - Sin sondeos ni temporizadores: el motor duerme hasta que Windows le avisa de algo. La excepción es el mando:
-  si el perfil usa sus botones, el motor lo lee continuamente.
+  si el perfil usa sus botones o el mando virtual está activado, el motor lo lee continuamente.
 - Cada pulsación se resuelve con una consulta directa a una tabla.
 - El gancho del ratón solo se instala si el perfil usa el ratón, para no despertar con cada movimiento.
 - La precisión de 1 ms solo se pide mientras se reproduce una macro.
