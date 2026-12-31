@@ -16,7 +16,7 @@ Un solo `.exe`, sin instalación, sin cuenta, sin telemetría y sin conexión a 
   escribir texto, abrir un programa, cambiar el DPI o el perfil, o quedar desactivado.
 - **Mando:** detecta mandos Xbox, PS3, PS4 y PS5, y en pruebas los de otras marcas. Los dibuja en pantalla y responde en directo. Botones,
   gatillos y direcciones de los sticks lanzan macros o pulsan teclas. Muestra la conexión y la batería.
-- **Macros del mando:** su propia sección, para montarlas haciendo clic en el dibujo o grabarlas con el mando, y para crear botones rápidos.
+- **Macros del mando:** su propia sección, para montarlas haciendo clic en el dibujo o grabarlas con el mando, crear botones rápidos y elegir qué botones no hacen nada.
   Que pulsen botones del mando, o cambiar y anular los originales, requiere [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/latest).
 - **Cascos:** volumen, micrófono y silencio de cualquier marca, salidas Game y Chat por separado, cambio de salida y un botón o tecla para silenciar el micrófono.
   Muestra la batería de los modelos compatibles.
@@ -30,9 +30,9 @@ Hasta la versión 0.4 se llamaba Fulgor; la configuración se traspasa sola.
 
 ## Descargar
 
-[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.10.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
+[**Descargar nimbo.exe**](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo.exe) (versión 0.11.0, Windows 10 y 11 de 64 bits). Ábrelo y listo: no hay que instalar nada.
 
-También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.10.0-windows-x64.zip), con las licencias.
+También en [.zip](https://github.com/suazindev/nimbo/raw/main/descargas/nimbo-0.11.0-windows-x64.zip), con las licencias.
 
 Windows puede mostrar «Windows protegió su PC», porque el programa no está firmado. Comprueba que lo descargaste de
 aquí y pulsa **Más información > Ejecutar de todas formas**. Las sumas SHA-256 están en [SHA256.txt](descargas/SHA256.txt).
